@@ -22,4 +22,4 @@ The build regenerates CSS. Tests check the project structure, context, manifest,
 
 [Earlier design system starter](https://github.com/silvermanjared-web/brand-design-system-starter) · [Inspect Figma and code](claude-prompts/inspect-figma-and-code.md)
 
-[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
+[What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
