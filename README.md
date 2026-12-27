@@ -1,25 +1,36 @@
-![Which design did we approve?](assets/cover.svg)
+[![Brand Context System. Which word would you circle?](assets/cover.svg)](proof-points.md)
 
-# Brand context system
+# Brand Context System
 
-A designer changes a button in one file. A developer has a different version, and the next brief references a screenshot. Which decision should carry into the product?
+Applications are up. Great. **How many got approved?**
 
-I use one reviewed description of the brand to connect the brief, design values, component guidance, and implementation. The example here uses a fictional brand. [My portfolio identity](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/08-brand-and-voice) has its own palette and type.
+I’d circle *approved*. Leave it out of the WEX story and you change the result. Put it in small type at the bottom of a slide and most people will miss it.
 
-## Follow a change
+I’m Jared Silverman. I write the copy, mark up the design, and check what reaches the screen. [Follow one word through the work](proof-points.md).
 
-1. Check the [brand context](context/brand-context.json) for the audience, voice, and design constraints.
-2. Review the [implementation brief](claude-prompts/build-design-system-from-context.md) and [example output](examples/example-output.md). Flag anything the source material leaves open.
-3. Edit approved values in [tokens.json](design-system/tokens.json). Generate [tokens.css](design-system/tokens.css) and inspect the diff.
-4. Compare the result with [component guidance](design-system/components.md) and check the interface in its actual setting.
+## My portfolio
 
-~~~bash
+- [What the copy needs to say](context/jared-silverman.json) covers the question, the result, and the limits of the claim.
+- [How the page should look](design-system/portfolio.json) defines the colors, type, and paper treatment. The build turns those choices into [CSS](design-system/portfolio.css).
+- [View the source](examples/portfolio.html) or open the local HTML file in a browser. Try the headline with and without the word *approved*. Check the source before you decide which version to use.
+
+[My brand guidelines](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/08-brand-and-voice/personal-brand-system.md) · [Editorial guidelines](https://github.com/silvermanjared-web/growth-architecture-os/blob/main/08-brand-and-voice/writing-style-guide.md)
+
+## A fictional brand
+
+Northstar Growth Studio has its own [brief](source-docs/sample-brand-brief.md), [voice](company/voice-and-tone.md), and [design rules](claude-notes/design-system-requirements.md). I use it to show what happens when a design changes between the brief and the build.
+
+1. Compare the [button on the sample page](selected-frontend-subfolder/sample-landing-page.html) with the [component guide](design-system/components.md).
+2. Check the proposed color pair against the [Northstar values](design-system/tokens.json). The sample retains its [original styles](selected-frontend-subfolder/sample-styles.css) for comparison.
+3. Follow the [handoff instructions](claude-prompts/build-design-system-from-context.md) and compare your findings with the [example](examples/example-output.md).
+
+## Check a change
+
+~~~sh
 npm run build:tokens
 npm test
 ~~~
 
-The build regenerates CSS. Tests check the project structure, context, manifest, and security expectations. Visual approval still belongs to the people responsible for the brand.
+The build writes separate stylesheets for the two identities. The tests check the generated values, copy, color contrast, and source files. Open the example at phone size and use a keyboard to check both versions. A person still reviews the work before release.
 
-[Earlier design system starter](https://github.com/silvermanjared-web/brand-design-system-starter) · [Inspect Figma and code](claude-prompts/inspect-figma-and-code.md)
-
-[What you can verify](proof-points.md) · [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [Repository relationships](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)
+[Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os) · [Jared Silverman](https://github.com/silvermanjared-web) · [How the projects connect](FEDERATION.md) · [Security](SECURITY.md) · [Usage terms](USAGE.md)

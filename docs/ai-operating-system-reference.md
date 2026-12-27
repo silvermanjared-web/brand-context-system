@@ -1,15 +1,10 @@
-# AI Operating System Reference
+# How I check a design change
 
-This repository applies the portfolio's shared AI operating-system pattern to context engineering and design implementation.
+If someone changes a color, I want to see every label that uses it. I use AI to scale those checks across versions. The [build](../scripts/build-design-tokens.js) and [tests](../tests/design-system.test.js) run locally with Node.js.
 
-The canonical reference lives in [Growth Architecture OS](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/04-ai-systems/ai-operating-system-reference).
+1. Pick the [portfolio](../context/jared-silverman.json) or the [fictional Northstar brief](../context/brand-context.json).
+2. Compare the proposed change with that brief, its source, and its intended use.
+3. Generate the stylesheets and review the differences. Check the label against its actual background.
+4. Open the page and review the wording, spacing, and keyboard controls. Keep unresolved decisions with the person who owns the brand.
 
-Local mapping:
-
-- **context** → structured brand, voice, source, code, Figma, and asset inputs;
-- **capability** → extraction, validation, token generation, and review;
-- **authority** → source-backed facts only; missing evidence stays a gap;
-- **execution** → token generation and deterministic validation;
-- **evidence** → manifests, example extraction, generated tokens, and tests.
-
-The system demonstrates that reliable AI-assisted design starts with structured context, not a clever prompt.
+The [technical reference](https://github.com/silvermanjared-web/growth-architecture-os/tree/main/04-ai-systems/ai-operating-system-reference) explains how other projects record the source, the action, and the result.

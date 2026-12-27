@@ -1,10 +1,10 @@
-# Component Contracts
+# Northstar components
 
-These component contracts translate the demo context into reusable implementation guidance.
+These rules apply to the fictional Northstar example. The [personal portfolio](../context/jared-silverman.json) has its own styles.
 
 ## Button
 
-Use semantic color tokens. Primary buttons use the accent token with sufficient text contrast. Focus state must remain visible. Disabled state must not rely on color alone.
+Use semantic color tokens. Use ink text on the accent background for primary buttons. [Check the contrast](../proof-points.md#what-changes-when-a-button-changes-color). Focus state must remain visible. Disabled state must not rely on color alone.
 
 ## Card
 

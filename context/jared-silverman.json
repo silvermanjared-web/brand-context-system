@@ -1,0 +1,46 @@
+{
+  "name": "Jared Silverman",
+  "scope": "Personal portfolio, GitHub, and Jared Media Group",
+  "sources": {
+    "brand": {
+      "edition": 2,
+      "url": "https://github.com/silvermanjared-web/growth-architecture-os/blob/main/08-brand-and-voice/personal-brand-system.md"
+    },
+    "editorial": {
+      "edition": 1,
+      "url": "https://github.com/silvermanjared-web/growth-architecture-os/blob/main/08-brand-and-voice/writing-style-guide.md"
+    },
+    "case": "https://github.com/silvermanjared-web/growth-architecture-os/blob/main/01-case-studies/wex-app-growth-rebuild.md"
+  },
+  "audience": "A leader deciding who should run a media team, review the creative, and make the next investment call.",
+  "bio": "I stabilize and scale growth systems. I lead media teams, shape creative, and build tools that help us decide where to spend the next dollar.",
+  "question": "What’s your second question?",
+  "example": {
+    "opening": "Applications are up. Great.",
+    "question": "How many got approved?",
+    "emphasis": "approved",
+    "result": "Approved applications grew about 500% after the rebuild.",
+    "limit": "We changed several things together. We can’t isolate the effect of any one change."
+  },
+  "editorial": [
+    "Start with what someone said. Ask a question whose answer could change a decision.",
+    "Use I for the call I made and we for the work we shared. Use the past tense for previous roles.",
+    "Use sentence case, the Oxford comma, and short sentences. Avoid em dashes, semicolons, and exclamation points.",
+    "Keep the measure, comparison, and uncertainty beside the number. Label a fictional example at the start.",
+    "Use a continuous excerpt for a quotation. Credit the author. Distinguish a narrator’s reading from the author’s voice.",
+    "Mention AI only when explaining how I execute a task or scale work.",
+    "End with a recommendation, a check, or a useful question."
+  ],
+  "design": {
+    "values": "design-system/portfolio.json",
+    "stylesheet": "design-system/portfolio.css",
+    "example": "examples/portfolio.html",
+    "cover": "assets/cover.svg",
+    "type": "Set questions in Bodoni Moda Medium. Use italic for the turn, Inter Medium for reading, and Inter Bold for labels.",
+    "color": "Use Espresso on Parchment. Underline Oxblood links. Use Amber for marks on Espresso. Keep meaning legible without color.",
+    "composition": "Tilt the backing sheet by four to six degrees. Keep the type level.",
+    "signature": "Use the hand-drawn Jared S. beside the work. Choose Oxblood on Parchment or Amber on Espresso. For the signed Jared Media Group logo, set the mark below the full lettering on white. Allow at least 210 pixels of width. Keep the original proportions.",
+    "film": "Open on the pencil and the question. Follow WEX with Stand Together. Credit each recommendation. Include a poster, captions, and a closing address the viewer has time to read.",
+    "artist_mark": "assets/artist.svg"
+  }
+}

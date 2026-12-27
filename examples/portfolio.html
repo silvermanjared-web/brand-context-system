@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which word would you circle? | Jared Silverman</title>
+  <link rel="stylesheet" href="../design-system/portfolio.css">
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: var(--ink); background: var(--surface); font: var(--weight-reading) 1rem/1.55 var(--font-sans) }
+    main { max-width: 74rem; margin: auto; padding: clamp(1.35rem,5vw,4rem) }
+    header, footer { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: .75rem; font-size: .92rem }
+    header { padding-bottom: 1rem; border-bottom: 1px solid var(--ink) }
+    footer { padding-top: 1.1rem; border-top: 1px solid var(--ink) }
+    a { color: var(--link); text-underline-offset: .21em; text-decoration-thickness: .08em }
+    a:focus-visible, input:focus-visible { outline: var(--focus-ring); outline-offset: .25rem }
+    h1, h2, .result { font: var(--weight-display) 1rem/var(--leading-display) var(--font-display); margin: 0; letter-spacing: -.04em; text-wrap: balance }
+    h1 { font-size: clamp(3.25rem,7.5vw,6.65rem); margin: .55em 0 .7em }
+    h1 em { color: var(--oxblood) }
+    h2 { font-size: clamp(2.2rem,3.6vw,3.2rem) }
+    .spread { display: grid; grid-template-columns: 1.2fr 1fr; gap: 8%; align-items: center; margin: 0 0 4.75rem }
+    .sheet { position: relative; isolation: isolate; color: var(--ink-on-espresso); margin: 0 1rem; padding: clamp(1.25rem,3vw,2.5rem) }
+    .sheet::before, .sheet::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--espresso) }
+    .sheet::before { z-index: -2; transform: rotate(var(--paper-tilt)); background: var(--sand); box-shadow: var(--sheet-shadow) }
+    .result { font-size: clamp(2.2rem,4.35vw,3.9rem); margin: 1.25rem 0 2.5rem; line-height: 1.13 }
+    .result em { color: var(--accent-on-espresso); text-decoration: underline; text-decoration-thickness: .04em; text-underline-offset: .09em }
+    .sheet label { display: inline-flex; align-items: center; gap: .65rem; cursor: pointer; min-height: 44px }
+    input:focus-visible { outline-color: var(--ink-on-espresso) }
+    input { margin: 0; width: 1.3rem; height: 1.3rem; accent-color: var(--amber); cursor: pointer }
+    .draft, .alternate, .sheet:has(input:not(:checked)) .full, .sheet:has(input:not(:checked)) .complete { display: none }
+    .sheet:has(input:not(:checked)) .draft, .sheet:has(input:not(:checked)) .alternate { display: inline }
+    .caption { font-size: .9rem; color: var(--sand) }
+    p { margin: 1.15rem 0; max-width: 44ch }
+    @media (max-width: 48rem) {
+      .spread { display: block; margin-bottom: 2.2rem }
+      .sheet { margin: 3.1rem .35rem 3.5rem }
+      .result { font-size: clamp(1.9rem,8vw,3.6rem) }
+    }
+    @media (max-width: 23rem) { h1 { font-size: 2.85rem } .result { font-size: 1.65rem } }
+    @media print { body { print-color-adjust: exact } .sheet label { display: none } }
+  </style>
+</head>
+<body>
+  <main>
+    <header><strong>Jared Silverman</strong><span>Brand Context System</span></header>
+    <h1>Which word would you <em>circle?</em></h1>
+    <div class="spread">
+      <section class="sheet" aria-label="Compare the two headlines">
+        <div aria-live="polite" aria-atomic="true">
+          <span class="caption complete">WEX · What we measured</span>
+          <span class="caption draft">Editing exercise · Incomplete claim</span>
+          <p class="result"><span class="full"><em>Approved</em> applications</span><span class="alternate">Applications</span> grew about 500% after the rebuild.</p>
+        </div>
+        <label><input type="checkbox" checked> Include the word “approved”</label>
+      </section>
+      <section>
+        <h2>Applications are up. Great.<br>How many got approved?</h2>
+        <p>At NP Digital, I led a paid search rebuild for WEX. We followed applications through approval. That last step changed how we compared campaigns.</p>
+        <p>Take out one word and the headline appears to count everyone who applied. I’d keep <em>approved</em> in the sentence, even if I had to lose the whole graphic.</p>
+        <p>We changed several things together. We can’t isolate the effect of any one change.</p>
+        <a href="https://github.com/silvermanjared-web/growth-architecture-os/blob/main/01-case-studies/wex-app-growth-rebuild.md">Read the WEX case</a>
+      </section>
+    </div>
+    <footer><img src="../assets/artist.svg" width="142" height="50" alt="Jared Silverman"><a href="https://github.com/silvermanjared-web/brand-context-system/blob/main/proof-points.md">Review the design decisions</a><a href="https://www.jaredmediagroup.com/">Jared Media Group</a></footer>
+  </main>
+</body>
+</html>

@@ -13,7 +13,7 @@ Security updates apply to the current `main` branch only.
 
 ## Scope
 
-This repository may contain brand context, design-system notes, prompts, selected front-end files, Figma references, asset manifests, web examples, and raw source documents used for AI-assisted design and front-end work.
+This repository may contain brand context, design-system notes, prompts, selected front-end files, Figma references, asset manifests, web examples, and raw source documents used for design and front-end work.
 
 Security-sensitive issues may include:
 
