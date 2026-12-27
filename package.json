@@ -2,7 +2,7 @@
   "name": "ai-context-design-system",
   "version": "1.0.0",
   "private": true,
-  "description": "Public-safe context-to-design operating system for AI-assisted extraction, tokens, components, validation, and handoff.",
+  "description": "Check brand decisions against the brief, the copy, and the page.",
   "type": "module",
   "scripts": {
     "build:tokens": "node scripts/build-design-tokens.js",

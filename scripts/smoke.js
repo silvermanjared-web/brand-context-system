@@ -18,4 +18,4 @@ for (const file of required) {
 
 const tokens = JSON.parse(fs.readFileSync("design-system/tokens.json", "utf8"));
 if (!tokens.color || !tokens.space) throw new Error("token groups missing");
-console.log("AI context & design system smoke test passed");
+console.log("Brand Context System smoke test passed");

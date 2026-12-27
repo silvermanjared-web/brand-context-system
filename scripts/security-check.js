@@ -2,6 +2,9 @@ import fs from "node:fs";
 
 const files = [
   "context/brand-context.json",
+  "context/jared-silverman.json",
+  "design-system/portfolio.json",
+  "examples/portfolio.html",
   "design-system/tokens.json",
   "company/company-name-and-blurb.md"
 ];
